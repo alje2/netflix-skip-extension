@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Auto Skip",
+  "version": "1.0",
+  "description": "Automatically clicks the Skip buttons on Netflix.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.netflix.com/*"
+      ],
+      "js": ["skip.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": []
+}
